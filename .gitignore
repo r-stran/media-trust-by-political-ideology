@@ -1,3 +1,4 @@
 .DS_Store
 replication/data/GSS_stata/gss7224_r3a.dta
 project/data/GSS_stata/
+.ipynb_checkpoints/
